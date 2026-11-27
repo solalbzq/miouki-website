@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>MiouKi — pistes de logo</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#FBF6EE;--sand:#F2E9DA;--ink:#1C1915;--muted:#6B6359;--clay:#D9532B}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,sans-serif}
+main{max-width:1180px;margin:0 auto;padding:48px 28px 80px}
+h1{font-family:'Bricolage Grotesque';font-size:44px;margin:0 0 6px;letter-spacing:-.02em}
+.lead{color:var(--muted);margin:0 0 40px}
+.piste{border:1px solid #1c191518;border-radius:28px;background:#fff;padding:28px;margin-bottom:24px}
+.head{display:flex;align-items:baseline;gap:14px;margin-bottom:6px}
+.tag{font:600 12px Inter;letter-spacing:.16em;text-transform:uppercase;color:var(--clay)}
+h2{font-family:'Bricolage Grotesque';font-size:30px;margin:0}
+.desc{color:var(--muted);margin:0 0 22px;max-width:760px;line-height:1.5}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.lockup{grid-column:span 2}@media(max-width:640px){.lockup{grid-column:auto}}
+.tile{border-radius:20px;display:grid;place-items:center;aspect-ratio:1;position:relative}
+.tile small{position:absolute;bottom:10px;left:12px;font-size:11px;opacity:.6}
+.ink{background:var(--ink);color:var(--cream)}.cr{background:var(--sand)}.clay{background:var(--clay)}
+.avatar{width:58%;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;overflow:hidden}
+.lockup{aspect-ratio:auto;padding:24px;display:flex;flex-direction:column;justify-content:center;gap:22px}
+.lk{display:flex;align-items:center;gap:12px}
+.wm{font-family:'Bricolage Grotesque';font-weight:800;font-size:38px;letter-spacing:-.03em}
+.wm b{color:var(--clay);font-weight:800}
+.fav{display:flex;gap:10px;align-items:center;font-size:12px;color:var(--muted)}
+</style></head><body><main>
+<h1>MiouKi — 3 pistes de logo</h1>
+<p class="lead">Même palette et même typo pour les trois. Chaque piste est montrée en grand, en photo de profil ronde (Instagram/LinkedIn), en favicon et avec le nom.</p>
+
+<!-- ============ PISTE A ============ -->
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="A" viewBox="0 0 64 64">
+    <path d="M9 28 L11 6 L25 16.5 Q32 14.8 39 16.5 L53 6 L55 28 C57 44 46 57 32 57 C18 57 7 44 9 28 Z" fill="var(--c1,#D9532B)"/>
+    <ellipse cx="23.5" cy="34" rx="3.3" ry="4" fill="var(--c2,#1C1915)"/>
+    <ellipse cx="40.5" cy="34" rx="3.3" ry="4" fill="var(--c2,#1C1915)"/>
+    <path d="M29.5 43 H34.5 L32 46 Z" fill="var(--c2,#1C1915)"/>
+  </symbol>
+  <symbol id="B" viewBox="0 0 64 64">
+    <path d="M9 56 L12.5 8 L32 31 L51.5 8 L55 56" fill="none" stroke="var(--c1,#1C1915)" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="23" cy="44" r="3.6" fill="var(--c2,#D9532B)"/>
+    <circle cx="41" cy="44" r="3.6" fill="var(--c2,#D9532B)"/>
+  </symbol>
+  <symbol id="C" viewBox="0 0 64 64">
+    <path d="M12 35 L19 27 L26 35" fill="none" stroke="var(--c1,#D9532B)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M38 35 L45 27 L52 35" fill="none" stroke="var(--c1,#D9532B)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M27 43 Q29.5 46.5 32 43 Q34.5 46.5 37 43" fill="none" stroke="var(--c2,#FBF6EE)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M2 43 H9 M3 50 H10 M55 43 H62 M54 50 H61" stroke="var(--c2,#FBF6EE)" stroke-width="3" stroke-linecap="round"/>
+  </symbol>
+</svg>
+
+<section class="piste">
+  <div class="head"><span class="tag">Piste A</span><h2>La tête de chat</h2></div>
+  <p class="desc">La version actuelle, redessinée : une tête pleine aux oreilles pointues et aux joues arrondies. Lisible, chaleureuse et très reconnaissable, même petite. C'est la plus « mascotte » des trois.</p>
+  <div class="row">
+    <div class="tile ink"><svg width="62%" height="62%"><use href="#A"/></svg><small>Sur encre</small></div>
+    <div class="tile cr"><div class="avatar clay"><svg width="64%" height="64%" style="--c1:#FBF6EE;--c2:#1C1915"><use href="#A"/></svg></div><small>Profil rond</small></div>
+    <div class="tile cr"><svg width="62%" height="62%" style="--c1:#1C1915;--c2:#FBF6EE"><use href="#A"/></svg><small>Monochrome</small></div>
+    <div class="tile cr lockup">
+      <div class="lk"><svg width="52" height="52" style="--c1:#D9532B"><use href="#A"/></svg><span class="wm">Miou<b>Ki</b></span></div>
+      <div class="fav"><svg width="16" height="16"><use href="#A"/></svg><svg width="24" height="24"><use href="#A"/></svg><svg width="32" height="32"><use href="#A"/></svg> favicon 16 / 24 / 32 px</div>
+    </div>
+  </div>
+</section>
+
+<section class="piste">
+  <div class="head"><span class="tag">Piste B</span><h2>Le M aux oreilles</h2></div>
+  <p class="desc">Un monogramme : les deux pointes du M deviennent les oreilles, deux points terracotta font les yeux. Plus sobre et plus « studio » ; le chat est là sans être une mascotte. Fonctionne bien en trait unique, en gravure ou en brodé.</p>
+  <div class="row">
+    <div class="tile ink"><svg width="58%" height="58%" style="--c1:#FBF6EE"><use href="#B"/></svg><small>Sur encre</small></div>
+    <div class="tile cr"><div class="avatar clay"><svg width="58%" height="58%" style="--c1:#FBF6EE;--c2:#1C1915"><use href="#B"/></svg></div><small>Profil rond</small></div>
+    <div class="tile cr"><svg width="58%" height="58%"><use href="#B"/></svg><small>Sur crème</small></div>
+    <div class="tile cr lockup">
+      <div class="lk"><svg width="48" height="48"><use href="#B"/></svg><span class="wm">Miou<b>Ki</b></span></div>
+      <div class="fav"><svg width="16" height="16"><use href="#B"/></svg><svg width="24" height="24"><use href="#B"/></svg><svg width="32" height="32"><use href="#B"/></svg> favicon 16 / 24 / 32 px</div>
+    </div>
+  </div>
+</section>
+
+<section class="piste">
+  <div class="head"><span class="tag">Piste C</span><h2>Le chat ^ ^</h2></div>
+  <p class="desc">Un visage de chat qui sourit, fait avec des signes de code : deux accents circonflexes pour les yeux fermés, un « w » pour la bouche, des « = » pour les moustaches. Clin d'œil au métier de développeur, très joueur, parfait en avatar. Demande un fond plein pour exister.</p>
+  <div class="row">
+    <div class="tile ink"><svg width="66%" height="66%"><use href="#C"/></svg><small>Sur encre</small></div>
+    <div class="tile cr"><div class="avatar" style="background:var(--ink)"><svg width="66%" height="66%"><use href="#C"/></svg></div><small>Profil rond</small></div>
+    <div class="tile clay"><svg width="66%" height="66%" style="--c1:#1C1915;--c2:#FBF6EE"><use href="#C"/></svg><small>Sur terracotta</small></div>
+    <div class="tile cr lockup">
+      <div class="lk"><div style="background:var(--ink);border-radius:12px;width:52px;height:52px;display:grid;place-items:center"><svg width="44" height="44"><use href="#C"/></svg></div><span class="wm">Miou<b>Ki</b></span></div>
+      <div class="fav">
+        <span style="background:var(--ink);border-radius:4px;display:grid;place-items:center;width:16px;height:16px"><svg width="16" height="16"><use href="#C"/></svg></span>
+        <span style="background:var(--ink);border-radius:6px;display:grid;place-items:center;width:24px;height:24px"><svg width="24" height="24"><use href="#C"/></svg></span>
+        <span style="background:var(--ink);border-radius:8px;display:grid;place-items:center;width:32px;height:32px"><svg width="32" height="32"><use href="#C"/></svg></span> favicon 16 / 24 / 32 px</div>
+    </div>
+  </div>
+</section>
+</main></body></html>
