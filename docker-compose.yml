@@ -1,0 +1,7 @@
+services:
+  web:
+    build: .
+    restart: unless-stopped
+    # Pas de "ports" : Dokploy (Traefik) relie le domaine au port 80 du conteneur.
+    expose:
+      - "80"
