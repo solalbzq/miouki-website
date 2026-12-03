@@ -64,7 +64,7 @@ function FeaturedProject({ p }: { p: Project }) {
         className="absolute left-1/2 top-0 h-28 w-28 -translate-x-1/2 text-content sm:h-36 sm:w-36"
         eyes="transparent"
       />
-      <div className="relative overflow-hidden rounded-[2rem] bg-raised">
+      <div className="relative overflow-hidden rounded-[2rem] bg-raised border border-line/10">
         <div className="grid items-center gap-8 p-6 sm:p-10 lg:grid-cols-[1.1fr_1fr] lg:gap-14 lg:p-14">
           <ProjectImage p={p} className="aspect-[16/10] rounded-2xl" />
           <div>
@@ -101,7 +101,7 @@ function FeaturedProject({ p }: { p: Project }) {
 
 function ProjectCard({ p }: { p: Project }) {
   return (
-    <article className="flex flex-col overflow-hidden rounded-[2rem] bg-raised">
+    <article className="flex flex-col overflow-hidden rounded-[2rem] bg-raised border border-line/10">
       <ProjectImage p={p} className="aspect-[16/9]" />
       <div className="flex flex-1 flex-col p-6 sm:p-8">
         <p className="text-[0.9375rem] font-medium text-secondary">

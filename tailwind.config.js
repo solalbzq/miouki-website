@@ -17,8 +17,8 @@ export default {
         line: token('line'),
       },
       fontFamily: {
-        display: ['"Bricolage Grotesque"', 'system-ui', 'sans-serif'],
-        sans: ['system-ui', '-apple-system', '"SF Pro Text"', '"Segoe UI"', 'Roboto', 'Inter', 'sans-serif'],
+        display: ['Inter', 'system-ui', 'sans-serif'],
+        sans: ['Inter', 'system-ui', '-apple-system', '"Segoe UI"', 'Roboto', 'sans-serif'],
       },
       fontSize: {
         body: ['1.0625rem', { lineHeight: '1.6' }], // 17 px, défaut HIG mobile

@@ -3,25 +3,26 @@
 @tailwind utilities;
 
 /*
- * Jetons MiouKi (charte Notion) — version fond blanc, toujours claire.
- * Contrastes mesurés sur blanc : content 17,5:1 · secondary 5,9:1 · accent 5,6:1
- * (texte et bouton, texte blanc dessus 5,6:1) · display 4,0:1 (grands titres uniquement).
- * Sur les cartes #F5F4F2 : secondary 5,4:1 · accent 5,1:1.
+ * Jetons MiouKi — DA validée le 03/12/2026 (Drive « DA-MiouKi.md ») :
+ * crème #FBF6EE, encre #1C1915, orange #D9532B, papier #FFFCF7, Inter Display.
+ * L'orange #D9532B ne sert qu'aux grands titres (contraste 3,6:1 sur crème) ;
+ * liens et boutons utilisent l'orange foncé #B4421F (5,2:1 sur crème).
  */
 :root {
   color-scheme: light;
-  --surface: 255 255 255;   /* Blanc #FFFFFF */
-  --raised: 245 244 242;    /* Gris très clair #F5F4F2 : cartes */
+  --surface: 251 246 238;   /* Crème #FBF6EE */
+  --raised: 255 252 247;    /* Papier #FFFCF7 : cartes */
   --content: 28 25 21;      /* Encre #1C1915 */
-  --secondary: 107 99 89;   /* Gris chaud #6B6359 */
-  --accent: 180 66 31;      /* Terracotta foncé #B4421F : liens, bouton principal */
-  --display: 217 83 43;     /* Terracotta #D9532B : grands titres uniquement */
+  --secondary: 102 94 84;   /* Gris chaud #665E54 */
+  --accent: 180 66 31;      /* Orange foncé #B4421F : liens, bouton principal */
+  --display: 217 83 43;     /* Orange MiouKi #D9532B : grands titres */
   --on-accent: 255 255 255;
   --line: 28 25 21;
 }
 
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-body { @apply bg-surface font-sans text-body text-content antialiased; }
+body { @apply bg-surface font-sans text-body text-content antialiased; font-optical-sizing: auto; }
+.font-display { font-variation-settings: 'opsz' 32; }
 ::selection { @apply bg-accent text-on-accent; }
 
 :focus-visible { outline: 3px solid rgb(var(--accent)); outline-offset: 3px; border-radius: 6px; }

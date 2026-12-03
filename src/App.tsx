@@ -3,6 +3,7 @@ import { Hero } from './components/Hero';
 import { Services } from './components/Services';
 import { Work } from './components/Work';
 import { Method } from './components/Method';
+import { Faq } from './components/Faq';
 import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
 
@@ -18,6 +19,7 @@ export default function App() {
         <Work />
         <Services />
         <Method />
+        <Faq />
         <Contact />
       </main>
       <Footer />

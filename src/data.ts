@@ -1,4 +1,4 @@
-export const CONTACT_EMAIL = 'solal@bzq.fr';
+export const CONTACT_EMAIL = 'miouki.pro@gmail.com';
 
 export const SOCIALS = {
   instagram: 'https://www.instagram.com/miou_ki/',
@@ -49,7 +49,7 @@ export const projects: Project[] = [
     ],
     role: 'Observer les besoins du club et les mettre en place',
     links: [],
-    image: '/img/tcb.jpg',
+    image: '/img/tcb.webp',
     imageAlt: 'Les courts du Tennis Club de Beauvoisin',
     imageFit: 'cover',
   },
