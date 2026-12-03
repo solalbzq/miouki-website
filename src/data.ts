@@ -1,4 +1,4 @@
-export const CONTACT_EMAIL = 'miouki.pro@gmail.com';
+export const CONTACT_EMAIL = 'contact@miouki.fr';
 
 export const SOCIALS = {
   instagram: 'https://www.instagram.com/miou_ki/',
