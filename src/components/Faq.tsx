@@ -1,7 +1,11 @@
 const faq = [
   {
-    q: 'La maquette est vraiment gratuite ?',
-    a: "Oui. On vous prépare un aperçu de votre site ou de vos publications, à vos couleurs. Si ça ne vous plaît pas, vous ne payez rien et on en reste là.",
+    q: "C'est quoi, le bilan gratuit ?",
+    a: "Une page claire sur votre présence en ligne : votre fiche Google, votre place sur Google Maps, ce que répond ChatGPT quand on cherche votre métier dans votre ville, votre site sur téléphone, et les 3 actions à faire en priorité. C'est gratuit et sans engagement.",
+  },
+  {
+    q: 'Pourquoi parler de ChatGPT ?',
+    a: "Parce que de plus en plus de gens demandent à une IA où manger, où se faire couper les cheveux ou quel club rejoindre. Les IA citent les commerces dont les infos sont complètes et cohérentes partout : fiche Google, site, annuaires, avis. On s'en occupe pour vous.",
   },
   {
     q: 'Combien de temps pour avoir mon site ?',
@@ -9,11 +13,11 @@ const faq = [
   },
   {
     q: 'Je pourrai modifier mon site moi-même ?',
-    a: "Oui, pour les choses du quotidien : horaires, actualités, photos. On vous montre comment faire. Pour le reste, la maintenance à 25 €/mois couvre l'hébergement, les mises à jour et les petites modifications.",
+    a: "Oui, pour les choses du quotidien : horaires, actualités, photos. On vous montre comment faire. Pour le reste, l'abonnement de votre pack comprend l'hébergement, la maintenance et les petites modifications.",
   },
   {
     q: 'Je dois payer tout d’un coup ?',
-    a: "Non : un acompte au démarrage, le reste à la mise en ligne. Le prix est fixé avant de commencer, sans surprise.",
+    a: "Non. Avec les packs Visible et Fidèle, vous choisissez : 0 € au départ et un abonnement avec 12 mois d'engagement, ou 490 € une fois et un abonnement moins cher dès le premier mois, sans engagement. Le prix est fixé avant de commencer, sans surprise.",
   },
   {
     q: 'Vous travaillez seulement à Montpellier et à Nîmes ?',

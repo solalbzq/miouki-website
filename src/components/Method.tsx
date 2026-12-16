@@ -1,7 +1,7 @@
 const steps = [
   {
     title: 'Premier échange',
-    text: "On se rencontre ou on s'appelle pour comprendre ce dont vous avez besoin. On vous prépare une maquette gratuite et une proposition claire et chiffrée, sans engagement.",
+    text: "On se rencontre ou on s'appelle pour comprendre ce dont vous avez besoin. On vous prépare un bilan visibilité gratuit et une proposition claire et chiffrée, sans engagement.",
   },
   {
     title: 'On construit',

@@ -2,7 +2,7 @@ import { Instagram } from 'lucide-react';
 import { CONTACT_EMAIL } from '../data';
 
 export function Contact() {
-  const subject = encodeURIComponent('Projet avec MiouKi');
+  const subject = encodeURIComponent('Mon bilan gratuit avec MiouKi');
   return (
     <section id="contact" className="scroll-mt-14 pb-24" aria-labelledby="contact-titre">
       <div className="container-x">
@@ -11,7 +11,7 @@ export function Contact() {
             Un projet, une idée, un outil <span className="text-display">qui vous manque</span> ?
           </h2>
           <p className="mx-auto mt-5 max-w-xl text-body text-secondary sm:text-xl sm:leading-relaxed">
-            Écrivez-nous en quelques lignes : on vous répond rapidement, et on vous prépare une maquette gratuite, sans engagement.
+            Écrivez-nous en quelques lignes : on vous répond rapidement, et on vous envoie votre bilan visibilité gratuit, sans engagement.
           </p>
           <div className="mt-9 flex flex-col items-center gap-3">
             <div className="flex flex-col items-center gap-3 sm:flex-row">
