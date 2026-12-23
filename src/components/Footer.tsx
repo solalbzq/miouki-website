@@ -4,17 +4,17 @@ import { Logo } from './Logo';
 
 export function Footer() {
   return (
-    <footer className="border-t border-line/10 py-10">
-      <div className="container-x flex flex-col gap-8 sm:flex-row sm:items-center sm:justify-between">
+    <footer className="pied py-10">
+      <div className="wrap flex flex-col gap-8 sm:flex-row sm:items-center sm:justify-between">
         <div className="space-y-2">
           <Logo />
-          <p className="text-sm text-secondary">
+          <p className="text-sm">
             by{' '}
             <a
               href={FOUNDER.url}
               target="_blank"
               rel="noreferrer"
-              className="font-medium text-content underline-offset-4 hover:text-accent hover:underline"
+              className="font-medium underline-offset-4 hover:underline"
             >
               {FOUNDER.name}
             </a>
@@ -27,7 +27,7 @@ export function Footer() {
               target="_blank"
               rel="noreferrer"
               aria-label="MiouKi sur Instagram"
-              className="grid h-11 w-11 place-items-center rounded-full border border-line/15 transition hover:border-content hover:bg-content hover:text-surface"
+              className="grid h-11 w-11 place-items-center rounded-full rond"
             >
               <Instagram size={18} />
             </a>
@@ -36,14 +36,14 @@ export function Footer() {
               target="_blank"
               rel="noreferrer"
               aria-label="MiouKi sur LinkedIn"
-              className="grid h-11 w-11 place-items-center rounded-full border border-line/15 transition hover:border-content hover:bg-content hover:text-surface"
+              className="grid h-11 w-11 place-items-center rounded-full rond"
             >
               <Linkedin size={18} />
             </a>
           </div>
-          <p className="text-sm text-secondary">
+          <p className="text-sm">
             © {new Date().getFullYear()} MiouKi ·{' '}
-            <a href="/mentions-legales.html" className="underline-offset-4 hover:text-content hover:underline">
+            <a href="/mentions-legales.html" className="underline-offset-4 hover:underline">
               Mentions légales
             </a>
           </p>

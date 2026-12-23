@@ -1,32 +1,32 @@
-import { ArrowDown } from "lucide-react";
+import { useState } from 'react';
+import { PlaneShade, Window } from './Scene';
 
 export function Hero() {
+  const [open, setOpen] = useState(false);
   return (
-    <section
-      id="top"
-      className="container-x pb-14 pt-16 text-center sm:pb-20 sm:pt-28"
-    >
-      <p className="text-[0.9375rem] font-medium text-secondary">
-        Création d'outils digitaux · Montpellier et Nîmes
-      </p>
-      <h1 className="mx-auto mt-5 max-w-4xl font-display text-[2.875rem] font-black leading-[1] tracking-[-0.045em] sm:text-7xl lg:text-[5.5rem]">
-        <span className="block sm:inline">Être trouvé.</span>{" "}
-        <span className="block sm:inline">Être choisi.</span>{" "}
-        <span className="block text-display">Faire revenir.</span>
-      </h1>
-      <p className="mx-auto mt-6 max-w-2xl text-body text-secondary sm:text-xl sm:leading-relaxed">
-        On crée les outils digitaux des commerces et des clubs : fiche Google
-        et présence sur les IA comme ChatGPT, site, carte de fidélité
-        numérique, applis de réservation ou de commande. Pour que vos clients
-        vous trouvent, vous choisissent et reviennent.
-      </p>
-      <div className="mt-9 flex flex-wrap justify-center gap-3">
-        <a href="#contact" className="btn-primary">
-          Recevoir mon bilan gratuit
-        </a>
-        <a href="#services" className="btn-secondary">
-          Voir l'offre <ArrowDown size={16} aria-hidden="true" />
-        </a>
+    <section id="top" className="wall hero">
+      <PlaneShade />
+      <div className="wrap hero-grid">
+        <div>
+          <h1>Faites la sieste, on garde la boutique.</h1>
+          <p className="lead">
+            On crée des outils digitaux sur mesure pour les commerces et les clubs : réservation, commande,
+            fidélité, site. Dites-nous ce qu’il vous faudrait, on vous dit comment on le ferait.
+          </p>
+          <div className="actions">
+            <a href="#contact" className="btn btn-ink">Parlons de votre idée</a>
+            <a href="#exemples" className="btn btn-line">Voir des exemples</a>
+          </div>
+          <p className="place">Entre Nîmes et Montpellier</p>
+        </div>
+        <button type="button" className="window-btn" onClick={() => setOpen((o) => !o)} aria-expanded={open} aria-describedby="sieste">
+          <span className="sr-only">{open ? 'Refermer les volets' : 'Ouvrir les volets'}</span>
+          <Window open={open} />
+          <span className="knock" aria-hidden="true">{open ? 'Refermer, il fait chaud' : 'Toquez aux volets'}</span>
+        </button>
+        <p id="sieste" className="sr-only" aria-live="polite">
+          {open ? "Exemple de ce qui arrive pendant la sieste : une réservation pour ce soir, un avis 5 étoiles, une carte de fidélité complétée." : ''}
+        </p>
       </div>
     </section>
   );

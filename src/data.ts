@@ -19,19 +19,21 @@ export type Project = {
   role?: string;
   /** Petite phrase discrète sous le résumé (clin d'œil). */
   teaser?: string;
-  /** Liens publics (aucun pour un outil interne) ; un lien sans url n'est pas affiché. */
+  /** Liens publics (aucun pour un outil interne) ; un lien sans url n’est pas affiché. */
   links: { label: string; url: string }[];
   image: string;
   imageAlt: string;
   imageFit: 'cover' | 'contain';
   bg?: string;
+  /** Couleur de l’affiche. */
+  tone: 'terre' | 'volet' | 'encre';
 };
 
 /** Le premier projet est mis en avant (grande carte, avec les oreilles du chat). */
 export const projects: Project[] = [
   {
     name: 'Tennis Club de Beauvoisin',
-    kind: 'Client · Les outils numériques du club',
+    kind: 'Client, les outils numériques du club',
     summary: 'Au fil des besoins du club, trois outils qui simplifient la vie des bénévoles et des joueurs.',
     parts: [
       {
@@ -40,11 +42,11 @@ export const projects: Project[] = [
       },
       {
         title: 'La Ligue des Champions',
-        text: 'Le classement « défi » du club, en direct : les joueurs déclarent leurs matchs et le classement suit.',
+        text: 'Le classement « défi » du club, en direct : les joueurs déclarent leurs matchs et le classement suit.',
       },
       {
         title: 'La gestion du tournoi',
-        text: 'Pour le tournoi Octobre Rose : équipes, poules, tableau final, planning des matchs et classement, au même endroit.',
+        text: 'Pour le tournoi Octobre Rose : équipes, poules, tableau final, planning des matchs et classement, au même endroit.',
       },
     ],
     role: 'Observer les besoins du club et les mettre en place',
@@ -52,32 +54,35 @@ export const projects: Project[] = [
     image: '/img/tcb.webp',
     imageAlt: 'Les courts du Tennis Club de Beauvoisin',
     imageFit: 'cover',
+    tone: 'terre',
   },
   {
     name: 'Linja',
-    kind: 'MiouKi × Flem · App mobile et web',
+    kind: 'MiouKi × Flem, app mobile et web',
     summary:
-      "Le suivi des bus TanGo en temps réel à Nîmes : position des bus sur la carte, lignes, arrêts et estimations d'arrivée, pour ne plus attendre à l'aveugle.",
-    teaser: "D'autres villes à venir...",
+      "Le suivi des bus TanGo en temps réel à Nîmes : position des bus sur la carte, lignes, arrêts et estimations d’arrivée, pour ne plus attendre à l’aveugle.",
+    teaser: "D’autres villes à venir…",
     links: [
       { label: 'Voir Linja', url: 'https://linja.bzq.fr' },
     ],
     kindLink: { text: 'Flem', url: 'https://flem.tv' },
     image: '/img/linja.webp',
-    imageAlt: 'Linja sur trois téléphones : la carte des bus, le détail de la ligne 6 et la liste des lignes',
+    imageAlt: 'Linja sur trois téléphones : la carte des bus, le détail de la ligne 6 et la liste des lignes',
     imageFit: 'cover',
+    tone: 'volet',
     bg: '#FFFFFF',
   },
   {
     name: 'Éveil Collectif',
-    kind: 'Client · Outil de gestion',
+    kind: 'Client, outil de gestion',
     summary:
-      "Une application pour gérer les intérimaires du médico-social : missions disponibles, plannings, suivi des affectations et facturation, sur mobile et sur le web.",
+      "Une application pour gérer les intérimaires du médico-social : missions disponibles, plannings, suivi des affectations et facturation, sur mobile et sur le web.",
     role: "Faciliter la communication et la gestion des intérimaires, avec une application pensée et construite de A à Z",
     links: [],
     image: '/img/eveilco.webp',
-    imageAlt: "L'application sur trois téléphones : les missions disponibles, le détail d'une mission et le suivi de ses missions",
+    imageAlt: "L’application sur trois téléphones : les missions disponibles, le détail d’une mission et le suivi de ses missions",
     imageFit: 'cover',
+    tone: 'encre',
     bg: '#FFFFFF',
   },
 ];

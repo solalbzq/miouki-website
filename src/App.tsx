@@ -16,8 +16,8 @@ export default function App() {
       <Nav />
       <main id="contenu">
         <Hero />
-        <Work />
         <Services />
+        <Work />
         <Method />
         <Faq />
         <Contact />

@@ -25,7 +25,7 @@ export function Logo() {
   return (
     <span className="flex items-center gap-2.5">
       <LogoMark className="h-7 w-7" />
-      <span className="font-display text-xl font-black tracking-[-0.045em]">
+      <span className="brand-name" translate="no">
         Miou<span className="text-display">Ki</span>
       </span>
     </span>
